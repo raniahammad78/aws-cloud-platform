@@ -24,3 +24,7 @@ output "rds_endpoint" {
   description = "Private PostgreSQL endpoint (reachable only inside the VPC)"
   value       = aws_db_instance.postgres.endpoint
 }
+output "github_actions_role_arn" {
+  description = "IAM Role ARN to save as AWS_ROLE_ARN in GitHub Secrets"
+  value       = aws_iam_role.github_actions.arn
+}

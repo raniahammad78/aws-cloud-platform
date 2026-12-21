@@ -21,3 +21,14 @@ variable "vpc_cidr" {
   type        = string
   default     = "10.0.0.0/16"
 }
+variable "github_owner" {
+  description = "GitHub username or organization that owns the repository"
+  type        = string
+  default     = "raniahammad78"
+}
+
+variable "github_repo" {
+  description = "GitHub repository name"
+  type        = string
+  default     = "aws-cloud-platform"
+}
