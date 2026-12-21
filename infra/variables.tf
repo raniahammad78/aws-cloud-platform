@@ -32,3 +32,8 @@ variable "github_repo" {
   type        = string
   default     = "aws-cloud-platform"
 }
+variable "alert_email" {
+  description = "Optional email address to receive CloudWatch alarm alerts via SNS"
+  type        = string
+  default     = ""
+}

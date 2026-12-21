@@ -28,3 +28,7 @@ output "github_actions_role_arn" {
   description = "IAM Role ARN to save as AWS_ROLE_ARN in GitHub Secrets"
   value       = aws_iam_role.github_actions.arn
 }
+output "sns_alerts_topic_arn" {
+  description = "SNS Topic ARN receiving CloudWatch alarm notifications"
+  value       = aws_sns_topic.alerts.arn
+}
